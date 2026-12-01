@@ -1,6 +1,6 @@
 # Pollen–pistil interactions across phylogenetic distance
 
-Data and code for [paper title], [authors], [journal, year]. [DOI]
+Data and code for Cohen, R. O., A. Masi, S. M. Chin, J. H. Williams, and D. A. R. Eaton. 2026. From recognition to neglect: Molecular and physiological responses to heterospecific pollen decay with evolutionary distance. bioRxiv.
 
 The repository has three parts:
 
@@ -148,4 +148,4 @@ The distance-decay script saves each JAGS fit in `results/deg/<species>/fits/` a
 
 ## Citation
 
-If you use these data or code, please cite [paper citation].
+...
