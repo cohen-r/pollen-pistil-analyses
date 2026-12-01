@@ -1,0 +1,15 @@
+# Command-line tools for scripts/rnaseq_preprocessing/ and scripts/annotation/
+#   conda env create -f environment.yml
+#   conda activate pollen-pistil-rnaseq
+name: pollen-pistil-rnaseq
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - fastqc
+  - trim-galore
+  - ribodetector
+  - star=2.7.11
+  - subread=2.0.6      # featureCounts
+  - samtools
+  - blast              # BLASTp against Arabidopsis
